@@ -4,7 +4,10 @@
 /node_modules
 /.pnp
 .pnp.js
-
+node_modules/
+build/
+.env
+*.log
 # testing
 /coverage
 
